@@ -10,30 +10,12 @@ background: '#0F0F0F'
 transition: slide-left
 ---
 
-<div class="flex flex-col items-center justify-center h-full gap-8">
-  <h2 class="text-3xl font-bold text-white mb-4">Scan to ask questions</h2>
-  <div class="w-52 h-52 bg-white rounded-lg flex items-center justify-center overflow-hidden">
-    <img src="/assets/qr_code_qa.jpg" alt="QR Code for Q&A" class="w-full h-full object-cover" />
-  </div>
-</div>
-
----
-layout: center
-class: text-center
-transition: slide-up
----
-
-<div class="flex flex-col items-center gap-8">
-  <h1 class="text-6xl font-bold tracking-tight text-white">Cursor IDE Workshop</h1>
-  <h2 class="text-3xl text-[#6E6E6E]">Khobar, KSA</h2>
-  <h3 class="text-2xl text-[#6E6E6E]">Tuesday, August 5th, 2025 • 5:00 PM - 6:00 PM</h3>
-  <p class="text-xl text-white opacity-80">Introduction to AI-Powered Development Using Cursor IDE</p>
-  <p class="text-lg text-[#6E6E6E] mt-4">Presented by <span class="text-white font-semibold">Abdulhakeem Almidan</span></p>
-  <p class="text-sm text-[#6E6E6E]">📧 [email@example.com] • 💼 [LinkedIn Profile]</p>
-</div>
-
-<div class="absolute right-8 bottom-8">
-  <img src="/assets/cursor-horizontal-dark-bg-app-icon-full-color@4x.png" alt="Cursor Logo" class="w-48 h-auto" />
+<div class="flex flex-col items-center justify-center h-full">
+  <h1 class="text-6xl font-bold tracking-tight text-white mb-8">Cursor IDE Workshop</h1>
+  <h2 class="text-3xl text-[#6E6E6E] mb-4">Khobar, KSA</h2>
+  <h3 class="text-2xl text-[#6E6E6E] mb-8">Tuesday, August 5th, 2025 • 5:00 PM - 6:00 PM</h3>
+  <p class="text-xl text-white opacity-80 mb-6">Introduction to AI-Powered Development Using Cursor IDE</p>
+  <p class="text-lg text-[#6E6E6E]">Presented by <span class="text-white font-semibold">Abdulhakeem Almidan</span></p>
 </div>
 
 ---
@@ -231,7 +213,7 @@ class: px-8
 
 <div class="grid grid-cols-2 gap-8 mt-8">
   <div class="bg-[#171717] border border-[#252525] rounded-lg p-6">
-    <h3 class="text-xl font-bold mb-4">📊 Official Stats</h3>
+    <h3 class="text-xl font-bold mb-4">📊 About</h3>
     <ul class="text-left text-sm text-[#6E6E6E] space-y-2">
       <li><strong>Developer:</strong> Anysphere Inc</li>
       <li><strong>Initial Release:</strong> 2023</li>
@@ -297,7 +279,7 @@ transition: slide-up
 
 <div class="text-4xl font-bold text-white mb-8">🔧</div>
 
-Official features from [cursor.com/features](https://cursor.com/features)
+[cursor.com/features](https://cursor.com/features)
 
 ---
 layout: center
@@ -361,7 +343,6 @@ class: px-8
       <ul class="text-sm text-[#6E6E6E] space-y-2">
         <li>Use images for visual context</li>
         <li>Quick questions on selected code</li>
-        <li>Access to files and symbols</li>
         <li>Internet search integration</li>
       </ul>
     </div>
@@ -521,19 +502,6 @@ background: '#171717'
 transition: slide-up
 ---
 
-# Break Time ☕
-
-<div class="text-4xl font-bold text-white mb-8">⏰</div>
-
-Get ready for hands-on coding!
-
----
-layout: section
-class: text-center
-background: '#171717'
-transition: slide-up
----
-
 # Hands-On Workshop
 
 <div class="text-4xl font-bold text-white mb-8">💻</div>
@@ -573,7 +541,7 @@ class: px-8
 
 <div v-click="1" class="mt-8 text-center">
   <div class="bg-[#0F0F0F] border border-[#252525] rounded-lg p-4 max-w-2xl mx-auto">
-    <p class="text-lg text-white">🚀 Goal: <span class="text-[#4ECDC4]">Write minimal code yourself</span>, let AI do the heavy lifting!</p>
+    <p class="text-lg text-white">🚀 Goal: Write minimal guidelines, and let the editor do the heavy lifting!</p>
   </div>
 </div>
 
@@ -638,58 +606,10 @@ class: px-8
 
 ---
 layout: center
-class: text-center px-8
----
-
-# Let's Start Building!
-
-<div class="mt-8">
-  <h2 class="text-3xl font-bold mb-8">Follow along as we create magic with AI</h2>
-</div>
-
-<div class="text-left max-w-2xl mx-auto bg-[#171717] border border-[#252525] rounded-lg p-6">
-  <h3 class="text-lg font-bold mb-4">🎯 Pro Tips During Workshop:</h3>
-  <ul class="text-sm text-[#6E6E6E] space-y-2">
-    <li>• Be specific in your requests to AI</li>
-    <li>• Use CMD+K for quick inline edits</li>
-    <li>• Don't hesitate to ask for explanations</li>
-    <li>• Iterate and refine based on results</li>
-    <li>• Ask questions during the process!</li>
-  </ul>
-</div>
-
----
-layout: center
 class: px-8 text-center
 ---
 
 # Q&A Session
-
-<div class="mt-8">
-  <h2 class="text-2xl font-bold mb-8">Your Questions, Our Answers</h2>
-</div>
-
-<div class="grid grid-cols-2 gap-8 max-w-4xl mx-auto">
-  <div class="bg-[#171717] border border-[#252525] rounded-lg p-6">
-    <h3 class="text-lg font-bold mb-4">💡 Common Questions</h3>
-    <ul class="text-left text-sm text-[#6E6E6E] space-y-2">
-      <li>How does Cursor compare to GitHub Copilot?</li>
-      <li>What about code security and privacy?</li>
-      <li>Can I use it with existing projects?</li>
-      <li>How much does it cost?</li>
-    </ul>
-  </div>
-  
-  <div class="bg-[#171717] border border-[#252525] rounded-lg p-6">
-    <h3 class="text-lg font-bold mb-4">🚀 Advanced Topics</h3>
-    <ul class="text-left text-sm text-[#6E6E6E] space-y-2">
-      <li>Best practices for prompt engineering</li>
-      <li>Team collaboration with Cursor</li>
-      <li>Integration with existing workflows</li>
-      <li>Custom model configurations</li>
-    </ul>
-  </div>
-</div>
 
 ---
 layout: center
@@ -731,22 +651,23 @@ class: text-center px-8
   <p class="text-lg text-[#6E6E6E] mb-4">The AI revolution in coding has just begun</p>
   
   <div class="bg-[#171717] border border-[#252525] rounded-lg p-6 max-w-md mx-auto">
-    <h3 class="text-xl font-bold mb-2">Presented by</h3>
-    <p class="text-lg text-white font-semibold">Abdulhakeem Almidan</p>
-    <p class="text-sm text-[#6E6E6E] mt-2">📧 [email@example.com]</p>
-    <p class="text-sm text-[#6E6E6E]">💼 [LinkedIn Profile]</p>
+    <h3 class="text-xl font-bold mb-4">Presented by</h3>
+    <p class="text-xl text-white font-semibold mb-3">Abdulhakeem Almidan</p>
+    <p class="text-sm text-[#6E6E6E] mb-2">📧 hakeemmidan@gmail.com</p>
   </div>
 </div>
 
-<div class="flex justify-center gap-12 items-center">
+<div class="flex justify-center gap-8 items-center">
   <div class="text-center">
-    <img src="/assets/cursor-horizontal-dark-bg-app-icon-full-color@4x.png" alt="Cursor Logo" class="w-32 h-auto mx-auto mb-4" />
-    <p class="text-white">Download Cursor IDE</p>
+    <div class="w-32 h-32 bg-white rounded-lg flex items-center justify-center">
+      <img src="/assets/cursor_downloads_qr.png" alt="Download Cursor QR" class="w-full h-full object-cover rounded-lg" />
+    </div>
+    <p class="text-white mt-2">Download Cursor IDE</p>
   </div>
   
   <div class="text-center">
     <div class="w-32 h-32 bg-white rounded-lg flex items-center justify-center">
-      <img src="/assets/qr_code_qa.jpg" alt="Contact QR" class="w-full h-full object-cover rounded-lg" />
+      <img src="/assets/abdulhakeem_linkedin_qr.png" alt="LinkedIn QR" class="w-full h-full object-cover rounded-lg" />
     </div>
     <p class="text-white mt-2">Stay Connected</p>
   </div>
