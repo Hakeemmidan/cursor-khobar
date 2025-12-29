@@ -1,6 +1,6 @@
 ---
-description: 
-globs: 
+description: Rule for creating developer-friendly presentations using Slidev Markdown, including slide separation, frontmatter options, and usage of layouts, classes, and transitions.
+globs: ["slides.md"
 alwaysApply: false
 ---
 # Creating Slides with Slidev
