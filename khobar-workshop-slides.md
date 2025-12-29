@@ -13,7 +13,6 @@ transition: slide-left
 <div class="flex flex-col items-center justify-center h-full">
   <h1 class="text-6xl font-bold tracking-tight text-white mb-8">Cursor IDE Workshop</h1>
   <h2 class="text-3xl text-[#6E6E6E] mb-4">Khobar, KSA</h2>
-  <h3 class="text-2xl text-[#6E6E6E] mb-8">Tuesday, August 5th, 2025 • 5:00 PM - 6:00 PM</h3>
   <p class="text-xl text-white opacity-80 mb-6">Introduction to AI-Powered Development Using Cursor IDE</p>
   <p class="text-lg text-[#6E6E6E]">Presented by <span class="text-white font-semibold">Abdulhakeem Almidan</span></p>
 </div>
@@ -148,6 +147,23 @@ class: px-8
 
 <div v-click="1" class="mt-8 text-center">
   <p class="text-lg text-white">We've moved from <span class="text-[#FF6B6B]">interrupting our workflow</span> to <span class="text-[#4ECDC4]">AI enhancing our flow</span></p>
+</div>
+
+---
+layout: center
+class: px-8
+---
+
+# AI is Gaining Massive Popularity
+
+## The Rise of AI in Software Development
+
+<div class="flex justify-center mt-8">
+  <img src="/assets/AI_stats_by_perplexity.png" alt="AI Statistics" class="max-w-4xl w-full h-auto" />
+</div>
+
+<div v-click="1" class="mt-6 text-center">
+  <p class="text-lg text-white">The numbers don't lie - <span class="text-[#4ECDC4]">AI is transforming how we code</span></p>
 </div>
 
 ---
@@ -496,6 +512,104 @@ class: px-8
 </div>
 
 ---
+layout: center
+class: text-center px-8
+---
+
+# And So Much More!
+
+<div class="grid grid-cols-3 gap-6 mt-8">
+  <div v-click="1" class="bg-[#171717] border border-[#252525] rounded-lg p-4">
+    <div class="text-3xl mb-3">🧠</div>
+    <h3 class="text-lg font-bold mb-2">Memory Bank</h3>
+    <p class="text-sm text-[#6E6E6E]">Persistent context across sessions</p>
+  </div>
+  
+  <div v-click="2" class="bg-[#171717] border border-[#252525] rounded-lg p-4">
+    <div class="text-3xl mb-3">🔄</div>
+    <h3 class="text-lg font-bold mb-2">Background Agent</h3>
+    <p class="text-sm text-[#6E6E6E]">Parallel task execution</p>
+  </div>
+  
+  <div v-click="3" class="bg-[#171717] border border-[#252525] rounded-lg p-4">
+    <div class="text-3xl mb-3">💾</div>
+    <h3 class="text-lg font-bold mb-2">Checkpoints</h3>
+    <p class="text-sm text-[#6E6E6E]">Restore previous states</p>
+  </div>
+  
+  <div v-click="4" class="bg-[#171717] border border-[#252525] rounded-lg p-4">
+    <div class="text-3xl mb-3">📝</div>
+    <h3 class="text-lg font-bold mb-2">AI Commit Messages</h3>
+    <p class="text-sm text-[#6E6E6E]">Intelligent git commits</p>
+  </div>
+  
+  <div v-click="5" class="bg-[#171717] border border-[#252525] rounded-lg p-4">
+    <div class="text-3xl mb-3">🔗</div>
+    <h3 class="text-lg font-bold mb-2">Model Context Protocol</h3>
+    <p class="text-sm text-[#6E6E6E]">External tool integration</p>
+  </div>
+  
+  <div v-click="6" class="bg-[#171717] border border-[#252525] rounded-lg p-4">
+    <div class="text-3xl mb-3">🏗️</div>
+    <h3 class="text-lg font-bold mb-2">Multi-Root Workspaces</h3>
+    <p class="text-sm text-[#6E6E6E]">Multiple repository support</p>
+  </div>
+</div>
+
+<div v-click="7" class="mt-8 text-center">
+  <p class="text-xl text-white">Cursor is constantly evolving with new AI-powered features!</p>
+</div>
+
+---
+layout: center
+class: text-center px-8
+---
+
+# Extensibility & Ecosystem
+
+<div class="grid grid-cols-2 gap-6 mt-8">
+  <div v-click="1" class="bg-[#171717] border border-[#252525] rounded-lg p-6">
+    <div class="flex items-center justify-between mb-4">
+      <h3 class="text-lg font-bold">🧠 Graphiti</h3>
+      <span class="text-[#FFD700] font-bold">⭐ 16k</span>
+    </div>
+    <p class="text-sm text-[#6E6E6E]">Build Real-Time Knowledge Graphs for AI Agents</p>
+    <p class="text-xs text-[#6E6E6E] mt-2">getzep/graphiti</p>
+  </div>
+  
+  <div v-click="2" class="bg-[#171717] border border-[#252525] rounded-lg p-6">
+    <div class="flex items-center justify-between mb-4">
+      <h3 class="text-lg font-bold">📋 Task Master</h3>
+      <span class="text-[#FFD700] font-bold">⭐ 20k</span>
+    </div>
+    <p class="text-sm text-[#6E6E6E]">AI-powered task management for Cursor</p>
+    <p class="text-xs text-[#6E6E6E] mt-2">eyaltoledano/claude-task-master</p>
+  </div>
+  
+  <div v-click="3" class="bg-[#171717] border border-[#252525] rounded-lg p-6">
+    <div class="flex items-center justify-between mb-4">
+      <h3 class="text-lg font-bold">📚 Awesome Rules</h3>
+      <span class="text-[#FFD700] font-bold">⭐ 32k</span>
+    </div>
+    <p class="text-sm text-[#6E6E6E]">Collection of curated Cursor rules</p>
+    <p class="text-xs text-[#6E6E6E] mt-2">PatrickJS/awesome-cursorrules</p>
+  </div>
+  
+  <div v-click="4" class="bg-[#171717] border border-[#252525] rounded-lg p-6">
+    <div class="flex items-center justify-between mb-4">
+      <h3 class="text-lg font-bold">🎯 Stagewise</h3>
+      <span class="text-[#FFD700] font-bold">⭐ 5.2k</span>
+    </div>
+    <p class="text-sm text-[#6E6E6E]">Edit frontend code by selection</p>
+    <p class="text-xs text-[#6E6E6E] mt-2">stagewise-io/stagewise</p>
+  </div>
+</div>
+
+<div v-click="5" class="mt-8 text-center">
+  <p class="text-lg text-white">Cursor's ecosystem is growing with <span class="text-[#4ECDC4]">powerful integrations</span> and community tools!</p>
+</div>
+
+---
 layout: section
 class: text-center
 background: '#171717'
@@ -547,65 +661,6 @@ class: px-8
 
 ---
 layout: center
-class: px-8
----
-
-# Workshop Steps
-
-<div class="grid grid-cols-1 gap-4 mt-8 max-w-4xl mx-auto">
-  <div class="bg-[#171717] border border-[#252525] rounded-lg p-4">
-    <div class="flex items-center gap-4">
-      <span class="text-2xl">1️⃣</span>
-      <div>
-        <h4 class="font-bold">Setup Project Structure</h4>
-        <p class="text-sm text-[#6E6E6E]">Use CMD+K to create initial files and folders</p>
-      </div>
-    </div>
-  </div>
-  
-  <div class="bg-[#171717] border border-[#252525] rounded-lg p-4">
-    <div class="flex items-center gap-4">
-      <span class="text-2xl">2️⃣</span>
-      <div>
-        <h4 class="font-bold">Build HTML Foundation</h4>
-        <p class="text-sm text-[#6E6E6E]">Ask AI to create semantic HTML structure</p>
-      </div>
-    </div>
-  </div>
-  
-  <div class="bg-[#171717] border border-[#252525] rounded-lg p-4">
-    <div class="flex items-center gap-4">
-      <span class="text-2xl">3️⃣</span>
-      <div>
-        <h4 class="font-bold">Style with CSS</h4>
-        <p class="text-sm text-[#6E6E6E]">Generate modern, responsive styles</p>
-      </div>
-    </div>
-  </div>
-  
-  <div class="bg-[#171717] border border-[#252525] rounded-lg p-4">
-    <div class="flex items-center gap-4">
-      <span class="text-2xl">4️⃣</span>
-      <div>
-        <h4 class="font-bold">Add JavaScript Functionality</h4>
-        <p class="text-sm text-[#6E6E6E]">Implement CRUD operations with AI help</p>
-      </div>
-    </div>
-  </div>
-  
-  <div class="bg-[#171717] border border-[#252525] rounded-lg p-4">
-    <div class="flex items-center gap-4">
-      <span class="text-2xl">5️⃣</span>
-      <div>
-        <h4 class="font-bold">Enhance & Polish</h4>
-        <p class="text-sm text-[#6E6E6E]">Add animations, persistence, and error handling</p>
-      </div>
-    </div>
-  </div>
-</div>
-
----
-layout: center
 class: px-8 text-center
 ---
 
@@ -630,7 +685,12 @@ class: px-8 text-center
   </div>
   <div class="bg-[#171717] border border-[#252525] rounded-lg p-6">
     <h3 class="text-lg font-bold mb-4 text-white">👥 Join Community</h3>
-    <p class="text-sm text-[#6E6E6E]">Connect with other AI-powered developers</p>
+    <p class="text-sm text-[#6E6E6E] mb-4">Connect with other AI-powered developers</p>
+    <div class="flex justify-center">
+      <div class="w-20 h-20 bg-white rounded-lg flex items-center justify-center">
+        <img src="/assets/discord_qr_code.jpg" alt="Discord QR Code" class="w-full h-full object-cover rounded-lg" />
+      </div>
+    </div>
   </div>
   <div class="bg-[#171717] border border-[#252525] rounded-lg p-6">
     <h3 class="text-lg font-bold mb-4 text-white">🔄 Practice</h3>
